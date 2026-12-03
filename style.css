@@ -1,1 +1,76 @@
 
+/* A07 CARPLAY - ESTILOS PRINCIPALES */
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #080d1c;
+color: white;
+min-height: 100vh;
+}
+
+header {
+padding: 25px;
+background: #101a30;
+text-align: center;
+}
+
+h1 {
+font-size: 28px;
+color: #ffffff;
+}
+
+button {
+border: none;
+border-radius: 14px;
+padding: 14px 20px;
+background: #147cff;
+color: white;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+}
+
+button:active {
+transform: scale(0.96);
+}
+
+.container {
+padding: 20px;
+}
+
+.card {
+background: #17243d;
+border: 1px solid #293d60;
+border-radius: 20px;
+padding: 20px;
+margin: 12px 0;
+}
+
+.clock {
+font-size: 48px;
+text-align: center;
+font-weight: bold;
+margin: 20px;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 15px;
+}
+
+@media (max-width: 600px) {
+.container {
+padding: 12px;
+}
+
+.clock {
+font-size: 38px;
+}
+}
