@@ -1,1 +1,13 @@
-
+{
+"id": "./",
+"name": "A07 CarPlay",
+"short_name": "A07 CarPlay",
+"description": "Panel multimedia inteligente para Samsung Galaxy A07",
+"start_url": "./",
+"scope": "./",
+"display": "standalone",
+"orientation": "landscape",
+"background_color": "#080B14",
+"theme_color": "#080B14",
+"lang": "es-MX"
+}
