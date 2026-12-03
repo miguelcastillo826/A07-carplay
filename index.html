@@ -1,1 +1,153 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="theme-color" content="#080d1c">
+
+<title>A07 CarPlay</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;padding:22px;
+
+ background:linear-gradient(145deg,#080d1c,#142d50);
+
+ color:white;font-family:Arial,sans-serif;
+
+ min-height:100vh
+
+}
+
+header{display:flex;justify-content:space-between;align-items:center}
+
+h1{font-size:25px}
+
+h1 span{color:#36d9ff}
+
+#clock{font-size:75px;font-weight:bold;margin-top:35px}
+
+#date{color:#a9bedb}
+
+h2{font-size:18px;margin-top:35px}
+
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+.app{
+
+ background:#1b3152;border:1px solid #365477;
+
+ border-radius:20px;padding:25px 10px;
+
+ text-align:center;color:white;text-decoration:none
+
+}
+
+.app b{display:block;font-size:32px;margin-bottom:10px}
+
+.music{
+
+ margin-top:25px;padding:20px;
+
+ background:#1b3152;border-radius:20px
+
+}
+
+.music a{
+
+ display:inline-block;padding:12px;
+
+ margin:5px;background:#1769a9;
+
+ color:white;text-decoration:none;border-radius:12px
+
+}
+
+footer{text-align:center;margin-top:35px;color:#9aafca}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>A07 <span>CARPLAY</span></h1>
+
+<span>● ONLINE</span>
+
+</header>
+
+<div id="clock">00:00</div>
+
+<div id="date"></div>
+
+<h2>APLICACIONES</h2>
+
+<div class="apps">
+
+<a class="app" href="https://open.spotify.com/"><b>♫</b>Spotify</a>
+
+<a class="app" href="https://music.youtube.com/"><b>▶</b>YouTube Music</a>
+
+<a class="app" href="https://maps.google.com/"><b>⌖</b>Mapas</a>
+
+<a class="app" href="https://youtube.com/"><b>▷</b>YouTube</a>
+
+<a class="app" href="https://play.google.com/store/games"><b>🎮</b>Juegos</a>
+
+<a class="app" href="https://google.com/"><b>🌐</b>Internet</a>
+
+</div>
+
+<div class="music">
+
+<h2>🎵 CENTRO MUSICAL</h2>
+
+<p>Sonido conectado a tu Pioneer por Bluetooth</p>
+
+<a href="https://open.spotify.com/">SPOTIFY</a>
+
+<a href="https://music.youtube.com/">YOUTUBE MUSIC</a>
+
+</div>
+
+<footer>Samsung Galaxy A07 · A07 CarPlay</footer>
+
+<script>
+
+function actualizar(){
+
+let d=new Date();
+
+document.getElementById("clock").textContent=
+
+d.toLocaleTimeString("es-MX",{hour:"2-digit",minute:"2-digit",hour12:false});
+
+document.getElementById("date").textContent=
+
+d.toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"long"});
+
+}
+
+actualizar();
+
+setInterval(actualizar,1000);
+
+</script>
+
+</body>
+
+</html>
+
 
